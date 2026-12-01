@@ -14,7 +14,15 @@ Presupueto: 1500€
 # Fase 1: El correo
 ## 1. Herramientas
 
-**Tabla**
+
+| Herramienta | Para qué sirve | Quién la utiliza |
+|---|---|---|
+| Gmail | Enviar y recibir correos electrónicos. | Estudiantes y trabajadores. |
+| Google Drive | Guardar y compartir archivos. | Estudiantes y empresas. |
+| Google Maps | Buscar lugares y planificar rutas. | Viajeros y particulares. |
+| Google Calendar | Organizar fechas y actividades. | Estudiantes y trabajadores. |
+| Google Sheets | Crear tablas y controlar gastos. | Empresas y particulares. |
+| Google Meet | Realizar videollamadas. | Profesores, alumnos y empresas. |
 
 ## 2. Diferencias entre IMAP y POP·
 IMAP y POP3 son protocolos que sirven para recibir correos electrónicos.
