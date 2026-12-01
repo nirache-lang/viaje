@@ -36,7 +36,16 @@ IMAP y POP3 son protocolos que sirven para recibir correos electrónicos.
 <img width="1248" height="702" alt="Etiquetainstitut" src="https://github.com/user-attachments/assets/6503f56c-a9df-40c9-940e-c10bfcdbfc04" />
 
 ## 4. Cinco filtros
-**Tabla**
+
+### 4. Cinco filtros
+
+| # | Criterio | Acción |
+|---|---|---|
+| 1 | Contiene `puig` | Aplicar la etiqueta **institut** |
+| 2 | Contiene `publicitat` | Saltar Recibidos y categorizar como **Promociones** |
+| 3 | De `rusben@elpuig.xeill.net` | Marcar como **importante** |
+| 4 | De `caridacastillo@elpuig.xeill.net` | Marcar como **importante** |
+| 5 | De `rramirez@elpuig.xeill.net` | **Destacar** |
 
 Puig:
 <img width="1829" height="898" alt="Captura desde 2026-12-01 12-11-19" src="https://github.com/user-attachments/assets/6490cc05-1c7d-4854-bc29-f4e6ab19000e" />
