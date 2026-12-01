@@ -112,8 +112,11 @@ Nos ayudan a comprobar que los correos son auténticos
 
 <img width="1829" height="493" alt="Captura desde 2026-12-01 12-41-28" src="https://github.com/user-attachments/assets/a671beec-ed22-4439-a2d5-a95dfc108815" />
 
-**Tabla**
-
+| Sistema | Función |
+|---|---|
+| SPF | PASS con la IP 54.240.4.4 |
+| DKIM | PASS con el dominio amazonses.com |
+| DMARC | FAIL |
 DMARC falla porque Moodle envía los correos a través de Amazon SES. Aunque SPF y DKIM funcionan, utilizan el dominio de Amazon y no coinciden con el del remitente (`noreply@newmoodle.elpuig.xeill.net`). Por eso, DMARC no se supera, aunque el correo llegue al destinatario.
 
 
