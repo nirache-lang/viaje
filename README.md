@@ -142,8 +142,23 @@ Correo caridadcastillo@elpuig.xeill.net:
 ## 1. Planificación de la ruta con Google Maps
 **Mapa del viaje**
 
-**Tabla**
+## Mapa del viaje
 
+He elegido Copenhague, la capital de Dinamarca, porque es una ciudad muy bonita, con mucha historia y lugares famosos. El viaje durará siete días, del 16 al 22, y visitaré la ciudad andando, en bicicleta y en transporte público.
+
+| Día | Lugar y actividades | Transporte |
+|---|---|---|
+| Día 1 (16) | Llegada a Copenhague, traslado al hotel y descanso. | Avión y metro. |
+| Día 2 (17) | Visita a Nyhavn, el Palacio de Amalienborg y la Sirenita. | A pie. |
+| Día 3 (18) | Palacio de Christiansborg, Strøget y la Torre Redonda (Rundetårn). | A pie. |
+| Día 4 (19) | Jardines de Tivoli y el mercado Torvehallerne. | A pie. |
+| Día 5 (20) | Castillo de Rosenborg y Jardín Botánico. | Metro y a pie. |
+| Día 6 (21) | Barrio de Christiania y paseo por sus calles. | Bicicleta y a pie. |
+| Día 7 (22) | Últimas visitas, comida y regreso a casa. | Metro y avión. |
+
+### Hotel
+
+(Aquí va la captura de tu mapa de Google Maps con el recorrido)
 
 **Foto mapa**
 
