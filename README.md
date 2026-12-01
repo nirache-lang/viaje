@@ -74,7 +74,33 @@ Para comprobar IMAP, hay que entrar en los ajustes de Gmail y buscar las opcione
 Para comprobar que el correo funciona bien, se pueden hacer pruebas entre dos cuentas. Primero, se envía un mensaje, se comprueba que llega y después se responde. También hay que revisar que la respuesta aparece correctamente y que los filtros y las etiquetas funcionan.
 
 **Pruebas**
+<img width="1829" height="898" alt="Captura desde 2026-12-01 12-37-20" src="https://github.com/user-attachments/assets/8dc25ad7-692b-4f99-b6e8-0adc5336df47" />
 
+
+**Pruebas de respuesta automática**
+<img width="1829" height="898" alt="Captura desde 2026-12-01 12-33-33" src="https://github.com/user-attachments/assets/f079928e-41d1-486e-914c-083f37340d1e" />
+
+**Respuesta automática:**
+<img width="1829" height="898" alt="Captura desde 2026-12-01 12-37-20" src="https://github.com/user-attachments/assets/5bc8c35f-7bba-4ab5-aa21-ec57d7a96ae4" />
+
+
+<img width="1829" height="898" alt="Captura desde 2026-12-01 12-38-32" src="https://github.com/user-attachments/assets/c80e8ece-60d5-44bd-a063-26230077cdc3" />
+
+
+## 4. Origen del mensaje: SPF, DKIM y DMARC
+Nos ayudan a comprobar que los correos son auténticos
+
+<img width="1829" height="493" alt="Captura desde 2026-12-01 12-41-28" src="https://github.com/user-attachments/assets/a671beec-ed22-4439-a2d5-a95dfc108815" />
+
+**Tabla**
+
+DMARC falla porque Moodle envía los correos a través de Amazon SES. Aunque SPF y DKIM funcionan, utilizan el dominio de Amazon y no coinciden con el del remitente (`noreply@newmoodle.elpuig.xeill.net`). Por eso, DMARC no se supera, aunque el correo llegue al destinatario.
+
+
+
+## 5. Lista de comprobaciones del correo
+
+**Tabla**
 
 
 
