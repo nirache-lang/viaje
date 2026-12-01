@@ -103,14 +103,166 @@ DMARC falla porque Moodle envía los correos a través de Amazon SES. Aunque SPF
 **Tabla**
 
 
+Correo rramirez@elpuig.xeill.net:
+<img width="1829" height="898" alt="Captura desde 2026-12-01 12-37-20" src="https://github.com/user-attachments/assets/289b5e71-62c5-4fc6-a0fd-426196a98ef5" />
 
 
-  
-Vuelo y hotel
+Correo rusben@elpuig.xeill.net:
+<img width="1829" height="493" alt="Captura desde 2026-12-01 12-45-44" src="https://github.com/user-attachments/assets/ffd5a62b-1236-4a21-87f6-6258e6536255" />
+
+
+Correo caridadcastillo@elpuig.xeill.net:
+<img width="1837" height="926" alt="Captura desde 2026-12-01 12-47-36" src="https://github.com/user-attachments/assets/767af955-3068-443b-8168-20ba7605f4a5" />
+
+
+# Fase 3: El viaje
+## 1. Planificación de la ruta con Google Maps
+**Mapa del viaje**
+
+**Tabla**
+
+
+**Foto mapa**
+
+
+
+## 2. Presupuesto en Google Sheets
+**Carpeta Drive**
+
+**tabla**
+
+
+## Vuelo y hotel
 He elegido el vuelo y el hotel de: https://www.logitravel.com/
 <img width="1920" height="1080" alt="Captura desde 2026-11-12 12-04-16" src="https://github.com/user-attachments/assets/1869ba7a-3351-43c8-a952-deedfc5026a8" />
 <img width="1920" height="1080" alt="Captura desde 2026-11-12 12-05-16" src="https://github.com/user-attachments/assets/be94edc0-a4bc-4190-a590-133f0dbd105c" />
 <img width="1920" height="1080" alt="Captura desde 2026-11-12 12-05-47" src="https://github.com/user-attachments/assets/43cb926f-eb19-4215-8871-d2e38defc31a" />
+
+**Hoja de cálculo**
+**Foto**
+
+
+## 3. Compartir los documentos con Google Drive
+
+Google Drive permite compartir la carpeta con otras personas y elegir qué pueden hacer:
+
+- **Lector:** puede ver los documentos, pero no modificarlos.
+- **Comentador:** puede verlos y añadir comentarios.
+- **Editor:** puede modificar los documentos y añadir archivos.
+
+
+**Tabla**
+
+**Diferencia entre compartir con cualquier persona y con personas concretas:**
+
+- **Cualquier persona con el enlace:** puede entrar quien tenga el enlace, dependiendo de los permisos.
+- **Personas concretas:** solo pueden acceder las personas a las que se les haya dado permiso.
+
+Para este trabajo es mejor compartirlo con personas concretas, ya que así se controla quién puede ver los documentos.
+
+Permisos:
+**Foto**
+
+## 4. Crear un calendario en Google Calendar
+He creado un calendario para organizar las actividades de mi viaje a Roma. Se llamará **CALENDARI_RAQUEL_RAMIREZ_CHAVEZ** y añadiré los planes de cada día, indicando los lugares que visitaré y las actividades que haré.
+
+<img width="1837" height="926" alt="Captura desde 2026-12-01 12-55-15" src="https://github.com/user-attachments/assets/914fdb7a-26c4-43d6-a194-89d4f53c31b8" />
+
+**Tabla**
+
+**Fotot calenadrio**
+
+**evento repetido**
+
+**recordatorios**
+
+**Invitaciones**
+
+
+También se pueden invitar personas a los eventos para que vean los detalles y confirmen su asistencia. En mi caso, he invitado a **rramirez@elpuig.xeill.net**.
+
+
+## 6. Crear una lista de tareas en Google Tasks
+
+Para organizar el viaje, he creado una lista llamada **PREPARATIVOS VIAJE A COPENHAGUE**, donde apuntaré todas las tareas que debo completar antes de salir.
+
+
+
+**Tabla**
+
+**Foto**
+
+
+
+
+
+
+## 7. Compartir el calendario
+Los permisos que se pueden dar al compartir un calendario son:
+
+- **Ver todos los detalles:** puede consultar los eventos y su información.
+- **Ver solo libre/ocupado:** solo puede ver cuándo estoy disponible.
+- **Hacer cambios en los eventos:** puede modificar y añadir actividades.
+- **Hacer cambios y administrar el uso compartido:** puede modificar el calendario y compartirlo con otras personas.
+
+**Tabla**
+
+Compartir el calendario permite que otras personas puedan ver las actividades y organizarse mejor. En mi caso, lo he compartido con **rramirez@elpuig.xeill.net** y **rusben@elpuig.xeill.net**.
+
+**FOTO**
+
+
+
+
+Incitación a rramirez@elpuig.xeill.net:
+
+
+
+
+
+Ver el calendario:
+
+
+
+
+# FASE 4. PERMISOS, SEGURIDAD I COMPROBACIONES
+## 1. Revisar quién tiene acceso a los documentos
+
+
+**Tabla**
+
+Permisos de Google Drive:
+**Foto**
+
+
+
+## 2. Verificación de dos pasos 
+La verificación en dos pasos sirve para proteger mejor las cuentas de Google. Para acceder, hay que confirmar la identidad de dos maneras diferentes, haciendo que la cuenta sea más segura.
+**Foto**
+
+Introducir contraseña:
+**Foto**
+
+Para confirmar el acceso, se utiliza un segundo método, como una notificación en el móvil o una llave de seguridad. Esto ayuda a evitar que otras personas entren en la cuenta aunque conozcan la contraseña.
+
+Se puede encontrar en **Cuenta de Google → Seguridad → Verificación en dos pasos**.
+
+**Foto**
+
+
+Activar la verificación:
+**Foto**
+
+## 3. Lista final de pruebas
+Esta tabla permite revisar que todos los apartados del trabajo estén bien hechos y comprobar que funcionan correctamente.
+
+
+**Tabla**
+
+
+
+
+
 Tarjeta de bus y metro para el transporte coste: pase City Pass Small  unos 440 DKK, unos 59 €
 comida:Durante mi primera semana en Copenhague haré una compra económica para una persona.
 El lunes desayunaré avena con leche y plátano, comeré arroz con pollo y verduras y cenaré una tortilla de huevo con tostadas y tomate. El gasto aproximado será de 65 DKK (8,70 €).
