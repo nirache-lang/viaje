@@ -83,8 +83,11 @@ Mensaje: **"Estic de vacances!"**.
 Para comprobar IMAP, hay que entrar en los ajustes de Gmail y buscar las opciones de POP e IMAP. IMAP sirve para tener los correos actualizados en todos los dispositivos. Se encuentra en **Configuración → Ver todos los ajustes → Reenvío y correo POP/IMAP**. Actualmente, Gmail lo tiene activado automáticamente.
 <img width="1829" height="898" alt="Captura desde 2026-12-01 12-26-09" src="https://github.com/user-attachments/assets/ab544316-7794-4088-a369-adb8369a0f69" />
 
-**Tabla**
-
+| Servicio | Servidor | Puerto | Seguridad | ¿Requiere autenticación? |
+|---|---|---|---|---|
+| IMAP (recibir) | `imap.gmail.com` | 993 | SSL/TLS | Sí (correo completo más contraseña o contraseña de aplicación). |
+| POP3 (recibir) | `pop.gmail.com` | 995 | SSL/TLS | Sí. |
+| SMTP (enviar) | `smtp.gmail.com` | 465 / 587 | SSL / STARTTLS | Sí. |
 
 
 ## 2-3 Prueba entre dos cuentas
