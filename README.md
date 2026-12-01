@@ -191,8 +191,15 @@ He creado un calendario para organizar las actividades de mi viaje a Roma. Se ll
 
 <img width="1837" height="926" alt="Captura desde 2026-12-01 12-55-15" src="https://github.com/user-attachments/assets/914fdb7a-26c4-43d6-a194-89d4f53c31b8" />
 
-**Tabla**
-
+| Día | Evento | Actividades |
+|---|---|---|
+| 16/11/26 | Llegada a Copenhague | Vuelo, traslado al alojamiento y descanso. |
+| 17/11/26 | Centro histórico | Ayuntamiento, Strøget y Torre Redonda (Rundetårn). |
+| 18/11/26 | Nyhavn y puerto | Paseo por Nyhavn, Amalienborg y paseo en barco por los canales. |
+| 19/11/26 | Palacios y realeza | Christiansborg, Castillo de Rosenborg y jardines del Rey. |
+| 20/11/26 | Zonas turísticas | Jardines de Tivoli y la Sirenita (Den Lille Havfrue). |
+| 21/11/26 | Barrio de Christiania | Pasear por Christiania y conocer la gastronomía danesa en Torvehallerne. |
+| 22/11/26 | Regreso | Últimas actividades y vuelta a casa. |
 **Fotot calenadrio**
 
 **evento repetido**
