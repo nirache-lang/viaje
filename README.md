@@ -247,7 +247,7 @@ He elegido el vuelo y el hotel de: https://www.logitravel.com/
 | Dins del pressupost |          |             |              | Sí               |
 
 
-**Hoja de cálculo**
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/34531f8a-c278-41b2-8d08-d547dc80f525" />
 **Foto**
 
 
