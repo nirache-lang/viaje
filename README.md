@@ -123,7 +123,20 @@ DMARC falla porque Moodle envía los correos a través de Amazon SES. Aunque SPF
 
 ## 5. Lista de comprobaciones del correo
 
-**Tabla**
+| Nº | Prueba | Resultado esperado |
+| --- | --- | --- |
+| 1 | Crear la etiqueta Institut. | La etiqueta aparece creada en Gmail. |
+| 2 | Crear el primer filtro de puig. | Los correos se organizan automáticamente. |
+| 3 | Crear el segundo filtro para los correos con publicidad. | Los correos se marcan con la etiqueta indicada. |
+| 4 | Crear el tercer filtro para los correos de rusben@elpuig.xeill.net. | Los correos de esta dirección se organizan según el filtro. |
+| 5 | Crear el cuarto filtro para los correos de caridadcastillo@elpuig.xeill.net. | Los correos de esta dirección aparecen destacados. |
+| 6 | Crear el quinto filtro para los correos de rramirez@elpuig.xeill.net. | Los correos se organizan automáticamente. |
+| 7 | Activar la respuesta automática. | Aparece el aviso de respuesta automática por vacaciones. |
+| 8 | Enviar un correo electrónico. | El correo llega correctamente al destinatario. |
+| 9 | Responder a un correo recibido. | La respuesta llega correctamente al destinatario. |
+| 10 | Comprobar que IMAP funciona. | Se confirma que IMAP está activado. |
+| 11 | Comprobar la configuración SPF. | Se muestra el resultado de la comprobación. |
+| 12 | Comprobar DKIM y DMARC. | Se muestran los resultados de ambas comprobaciones. |
 
 
 Correo rramirez@elpuig.xeill.net:
@@ -238,7 +251,11 @@ Google Drive permite compartir la carpeta con otras personas y elegir qué puede
 - **Editor:** puede modificar los documentos y añadir archivos.
 
 
-**Tabla**
+| Permiso | Qué puedes hacer |
+| --- | --- |
+| **Lector** | Ver los documentos sin poder cambiarlos. |
+| **Comentador** | Ver los documentos y escribir opiniones o sugerencias. |
+| **Editor** | Ver, escribir y realizar cambios en los documentos. |
 
 **Diferencia entre compartir con cualquier persona y con personas concretas:**
 
@@ -248,10 +265,11 @@ Google Drive permite compartir la carpeta con otras personas y elegir qué puede
 Para este trabajo es mejor compartirlo con personas concretas, ya que así se controla quién puede ver los documentos.
 
 Permisos:
-**Foto**
+<img width="1026" height="807" alt="Captura de Pantalla 2026-12-02 a las 14 20 38" src="https://github.com/user-attachments/assets/74787669-dfb3-4c8c-926c-4368eb00b3e9" />
+
 
 ## 4. Crear un calendario en Google Calendar
-He creado un calendario para organizar las actividades de mi viaje a Roma. Se llamará **CALENDARI_RAQUEL_RAMIREZ_CHAVEZ** y añadiré los planes de cada día, indicando los lugares que visitaré y las actividades que haré.
+He creado un calendario para organizar las actividades de mi viaje a Roma. Se llamará **CALENDARI_NAGORE_IRACHE_SALGUERO** y añadiré los planes de cada día, indicando los lugares que visitaré y las actividades que haré.
 
 <img width="1837" height="926" alt="Captura desde 2026-12-01 12-55-15" src="https://github.com/user-attachments/assets/914fdb7a-26c4-43d6-a194-89d4f53c31b8" />
 
@@ -265,12 +283,25 @@ He creado un calendario para organizar las actividades de mi viaje a Roma. Se ll
 | 21/11/26 | Barrio de Christiania | Pasear por Christiania y conocer la gastronomía danesa en Torvehallerne. |
 | 22/11/26 | Regreso | Últimas actividades y vuelta a casa. |
 **Fotot calenadrio**
+<img width="1439" height="803" alt="Captura de Pantalla 2026-12-02 a las 14 29 50" src="https://github.com/user-attachments/assets/ea3baae6-2976-4336-8312-1413b3cdfa4f" />
 
-**evento repetido**
 
-**recordatorios**
+**Evento repetido: hacer una foto**
+<img width="1439" height="803" alt="Captura de Pantalla 2026-12-02 a las 14 43 00" src="https://github.com/user-attachments/assets/cab54663-7ee3-452c-b871-df96e14f64e8" />
+
+<img width="1439" height="803" alt="Captura de Pantalla 2026-12-02 a las 14 39 42" src="https://github.com/user-attachments/assets/a9b94770-0caa-421a-9f3b-384970f46c9d" />
+
+
+
+**Recordatorios**
+<img width="1439" height="803" alt="Captura de Pantalla 2026-12-02 a las 14 45 10" src="https://github.com/user-attachments/assets/36edb7f7-1f96-46f7-94ee-f30fd7fe0aea" />
+
 
 **Invitaciones**
+<img width="1439" height="803" alt="Captura de Pantalla 2026-12-02 a las 14 46 18" src="https://github.com/user-attachments/assets/72287598-5de8-49dc-b76f-9465d16930bc" />
+
+
+
 
 
 También se pueden invitar personas a los eventos para que vean los detalles y confirmen su asistencia. En mi caso, he invitado a **rramirez@elpuig.xeill.net**.
@@ -280,13 +311,20 @@ También se pueden invitar personas a los eventos para que vean los detalles y c
 
 Para organizar el viaje, he creado una lista llamada **PREPARATIVOS VIAJE A COPENHAGUE**, donde apuntaré todas las tareas que debo completar antes de salir.
 
+### Tabla de tareas – Viaje a Copenhague
+
+| Nº | Tarea||
+|:---:|---|:---:|
+| 1 | Buscar los lugares más turísticos de Copenhague. |
+| 2 | Hacer una lista de restaurantes típicos daneses y comida tradicional. | 
+| 3 | Consultar el cambio de moneda y los métodos de pago. | 
+| 4 | Investigar cómo llegar desde el aeropuerto al centro. | 
+| 5 | Preparar una ruta para visitar Nyhavn y sus alrededores. |
+| 6 | Consultar la previsión meteorológica de los días del viaje. | 
+| 7 | Buscar tiendas y mercados para visitar. | 
 
 
-**Tabla**
-
-**Foto**
-
-
+<img width="1439" height="803" alt="Captura de Pantalla 2026-12-02 a las 14 56 46" src="https://github.com/user-attachments/assets/0a706f23-10b9-43b6-aef2-ea315325469d" />
 
 
 
@@ -294,27 +332,32 @@ Para organizar el viaje, he creado una lista llamada **PREPARATIVOS VIAJE A COPE
 ## 7. Compartir el calendario
 Los permisos que se pueden dar al compartir un calendario son:
 
-- **Ver todos los detalles:** puede consultar los eventos y su información.
-- **Ver solo libre/ocupado:** solo puede ver cuándo estoy disponible.
-- **Hacer cambios en los eventos:** puede modificar y añadir actividades.
-- **Hacer cambios y administrar el uso compartido:** puede modificar el calendario y compartirlo con otras personas.
+### Tabla de permisos para compartir un calendario
 
-**Tabla**
+| Permiso | Descripción |
+| --- | --- |
+| **Ver todos los detalles** | Puede consultar todos los eventos y su información. |
+| **Ver solo libre/ocupado** | Solo puede ver cuándo estoy disponible, sin acceder a los detalles de los eventos. |
+| **Hacer cambios en los eventos** | Puede modificar los eventos existentes y añadir nuevas actividades. |
+| **Hacer cambios y administrar el uso compartido** | Puede modificar el calendario y compartirlo con otras personas, así como gestionar los permisos de acceso. |
 
 Compartir el calendario permite que otras personas puedan ver las actividades y organizarse mejor. En mi caso, lo he compartido con **rramirez@elpuig.xeill.net** y **rusben@elpuig.xeill.net**.
 
-**FOTO**
+<img width="1439" height="803" alt="Captura de Pantalla 2026-12-02 a las 15 04 14" src="https://github.com/user-attachments/assets/b3db75ce-a280-4528-a908-8ff327f7b3e2" />
+
 
 
 
 
 Incitación a rramirez@elpuig.xeill.net:
 
+<img width="1439" height="803" alt="Captura de Pantalla 2026-12-02 a las 15 05 08" src="https://github.com/user-attachments/assets/66dc8a2f-f3b3-45e7-a674-ebdf63f02440" />
 
 
 
 
 Ver el calendario:
+<img width="1439" height="803" alt="Captura de Pantalla 2026-12-02 a las 15 06 20" src="https://github.com/user-attachments/assets/4fcebe1c-7386-45cf-8439-ba9f0b371642" />
 
 
 
@@ -323,29 +366,38 @@ Ver el calendario:
 ## 1. Revisar quién tiene acceso a los documentos
 
 
-**Tabla**
+### Tabla de permisos y accesos en GitHub
+
+| Recurso en GitHub | Usuario con acceso | Permisos |
+| --- | --- | --- |
+| Repositorio del presupuesto | Profesor | Puede revisar el contenido, consultar los archivos y comentar los cambios. |
+| Carpeta de documentos | Personas autorizadas | Pueden acceder y gestionar los documentos según sus responsabilidades. |
+| Proyecto de GitHub | Profesor | Puede consultar y supervisar toda la información del proyecto. |
+| Proyecto de GitHub | Compañero | Puede consultar la información y colaborar en el proyecto. |
+| Repositorio o proyecto | Personas con el enlace | Pueden visualizar el contenido sin realizar modificaciones. |
+
+
 
 Permisos de Google Drive:
-**Foto**
+<img width="1439" height="803" alt="Captura de Pantalla 2026-12-02 a las 15 11 47" src="https://github.com/user-attachments/assets/b1a8fc99-ac8c-406a-9ef5-35e39123de87" />
+
 
 
 
 ## 2. Verificación de dos pasos 
 La verificación en dos pasos sirve para proteger mejor las cuentas de Google. Para acceder, hay que confirmar la identidad de dos maneras diferentes, haciendo que la cuenta sea más segura.
-**Foto**
-
-Introducir contraseña:
-**Foto**
 
 Para confirmar el acceso, se utiliza un segundo método, como una notificación en el móvil o una llave de seguridad. Esto ayuda a evitar que otras personas entren en la cuenta aunque conozcan la contraseña.
 
 Se puede encontrar en **Cuenta de Google → Seguridad → Verificación en dos pasos**.
 
-**Foto**
-
+<img width="1439" height="803" alt="Captura de Pantalla 2026-12-02 a las 15 16 34" src="https://github.com/user-attachments/assets/35ba1dbe-d95b-4659-a95c-d56ab8dda24b" />
 
 Activar la verificación:
-**Foto**
+<img width="1439" height="803" alt="Captura de Pantalla 2026-12-02 a las 15 17 32" src="https://github.com/user-attachments/assets/cd5cda6c-8251-4e8b-acb9-e83f636b8a35" />
+
+
+
 
 ## 3. Lista final de pruebas
 Esta tabla permite revisar que todos los apartados del trabajo estén bien hechos y comprobar que funcionan correctamente.
