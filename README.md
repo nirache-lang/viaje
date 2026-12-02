@@ -409,8 +409,7 @@ Activar la verificación:
 
 
 ## 3. Lista final de pruebas
-Esta tabla permite revisar que todos los apartados del trabajo estén bien hechos y comprobar que funcionan correctamente.
-
+Esta tabla permite verificar que todas las herramientas y actividades del proyecto funcionan correctamente.
 
 
 | **Nº** | **Prueba**                              | **Resultado esperado**                       | **Resultado obtenido** |
