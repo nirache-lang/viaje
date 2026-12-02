@@ -156,18 +156,45 @@ He elegido Copenhague, la capital de Dinamarca, porque es una ciudad muy bonita,
 | Día 6 (21) | Barrio de Christiania y paseo por sus calles. | Bicicleta y a pie. |
 | Día 7 (22) | Últimas visitas, comida y regreso a casa. | Metro y avión. |
 
-### Hotel
-
-(Aquí va la captura de tu mapa de Google Maps con el recorrido)
-
-**Foto mapa**
+**Vuelo:***
+<img width="1607" height="931" alt="Captura desde 2026-12-02 08-31-30" src="https://github.com/user-attachments/assets/03b2c587-6a4e-4b2e-adfc-09968817e9b8" />
 
 
+**Hotel:**
+<img width="1607" height="931" alt="Captura desde 2026-12-02 08-32-32" src="https://github.com/user-attachments/assets/f70140b2-8014-4385-93b9-75e7d51361ec" />
 
-## 2. Presupuesto en Google Sheets
-**Carpeta Drive**
+**Día 1:**
 
-**tabla**
+
+**Día 2:**
+
+
+**Día 3:**
+
+
+
+
+
+**Día 4:**
+
+
+
+**Día 5:**
+
+
+
+**Día 6:**
+
+
+
+
+**Día 7:**
+
+
+
+
+
+
 
 
 ## Vuelo y hotel
@@ -175,6 +202,15 @@ He elegido el vuelo y el hotel de: https://www.logitravel.com/
 <img width="1920" height="1080" alt="Captura desde 2026-11-12 12-04-16" src="https://github.com/user-attachments/assets/1869ba7a-3351-43c8-a952-deedfc5026a8" />
 <img width="1920" height="1080" alt="Captura desde 2026-11-12 12-05-16" src="https://github.com/user-attachments/assets/be94edc0-a4bc-4190-a590-133f0dbd105c" />
 <img width="1920" height="1080" alt="Captura desde 2026-11-12 12-05-47" src="https://github.com/user-attachments/assets/43cb926f-eb19-4215-8871-d2e38defc31a" />
+
+
+
+
+
+## 2. Presupuesto en Google Sheets
+**Carpeta Drive**
+
+**tabla**
 
 **Hoja de cálculo**
 **Foto**
