@@ -156,39 +156,52 @@ He elegido Copenhague, la capital de Dinamarca, porque es una ciudad muy bonita,
 | Día 6 (21) | Barrio de Christiania y paseo por sus calles. | Bicicleta y a pie. |
 | Día 7 (22) | Últimas visitas, comida y regreso a casa. | Metro y avión. |
 
-**Vuelo:***
-<img width="1607" height="931" alt="Captura desde 2026-12-02 08-31-30" src="https://github.com/user-attachments/assets/03b2c587-6a4e-4b2e-adfc-09968817e9b8" />
-
-
-**Hotel:**
-<img width="1607" height="931" alt="Captura desde 2026-12-02 08-32-32" src="https://github.com/user-attachments/assets/f70140b2-8014-4385-93b9-75e7d51361ec" />
 
 **Día 1:**
 
+**Vuelo:***
+<img width="1607" height="931" alt="Captura desde 2026-12-02 09-03-38" src="https://github.com/user-attachments/assets/23d75db9-478b-42b3-b983-7c4a448e766f" />
+
+
+
+**Hotel:**
+<img width="1607" height="931" alt="Captura desde 2026-12-02 09-04-25" src="https://github.com/user-attachments/assets/23c63c0b-16be-4eb8-8cc6-852636b44740" />
+
+
+
 
 **Día 2:**
+<img width="1607" height="931" alt="Captura desde 2026-12-02 09-05-33" src="https://github.com/user-attachments/assets/95421bd6-20e0-4a42-b0a1-35db310187a1" />
+
 
 
 **Día 3:**
+<img width="1607" height="931" alt="Captura desde 2026-12-02 09-06-18" src="https://github.com/user-attachments/assets/eb36ef60-be6a-4aee-8fb2-54be84c9c3de" />
+
 
 
 
 
 
 **Día 4:**
+<img width="1607" height="931" alt="Captura desde 2026-12-02 09-02-23" src="https://github.com/user-attachments/assets/8e39f466-5249-4090-9694-a7831ce23dd1" />
+
 
 
 
 **Día 5:**
+<img width="1607" height="931" alt="Captura desde 2026-12-02 09-08-43" src="https://github.com/user-attachments/assets/f742c39b-7390-4ab9-a835-42f4c406cbe6" />
 
 
 
 **Día 6:**
+<img width="1607" height="931" alt="Captura desde 2026-12-02 09-09-28" src="https://github.com/user-attachments/assets/fc430c1d-2f7d-4f85-84f7-4c72ef2a7aa5" />
 
 
 
 
 **Día 7:**
+<img width="1607" height="931" alt="Captura desde 2026-12-02 09-10-42" src="https://github.com/user-attachments/assets/7f3cb452-15e4-4116-8794-aabfc7cc3b4c" />
 
 
 
