@@ -236,7 +236,14 @@ He elegido el vuelo y el hotel de: https://www.logitravel.com/
 ## 2. Presupuesto en Google Sheets
 [**Carpeta Drive**](https://drive.google.com/drive/folders/15sRtVhAwpyYEne2tphOCo6-IBIp1JkBg?usp=drive_link)
 
-**tabla**
+
+Concepto	Importe	Total	Presupuesto	Dinero restante
+Transporte	59 €			
+Alojamiento y vuelo	975 €			
+Menjar	52 €			
+Entradas y visitas	92,21 €			
+Total de gastos		1.178,21 €	1.500 €	321,79 €
+Dins del pressupost				Sí
 
 **Hoja de cálculo**
 **Foto**
