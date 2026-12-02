@@ -140,7 +140,7 @@ Correo caridadcastillo@elpuig.xeill.net:
 
 # Fase 3: El viaje
 ## 1. Planificación de la ruta con Google Maps
-**Mapa del viaje**
+[**Mapa del viaje**](https://www.google.com/maps/d/edit?mid=1CygqiERS_MbjZbHpHDAqyaq-M_RfIpY&usp=sharing)
 
 ## Mapa del viaje
 
